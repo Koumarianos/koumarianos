@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://koumarianos24.gr">
+  <a href="https://koumarianos.com">
     <img src="https://img.shields.io/badge/-Website-007acc?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=282828" alt="Website">
   </a>
 
