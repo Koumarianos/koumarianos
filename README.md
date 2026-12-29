@@ -100,6 +100,17 @@ const koumarianos = {
 
 ---
 
+## 📊 Languages & Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Koumarianos&theme=gruvbox" alt="Repos per Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Koumarianos&theme=gruvbox" alt="Most Commit Language" />
+
+</div>
+
+---
+
 <div align="center">
 
 ### 💬 Let's connect
