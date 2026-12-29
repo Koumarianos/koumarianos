@@ -92,36 +92,9 @@ const koumarianos = {
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**ToolZone**](https://github.com/Koumarianos/ToolZone) | Latest project, updated May 2026 | TypeScript |
+| [**ToolZone**](https://github.com/Koumarianos/ToolZone) | Latest project | TypeScript |
 | [**portfolioV2**](https://github.com/Koumarianos/portfolioV2) | New personal website released! | HTML |
-| [**website / RigTree**](https://github.com/Koumarianos/website) | Source code behind RigTree | JavaScript |
-| [**koumarianos_appearance**](https://github.com/Koumarianos/koumarianos_appearance) | ESX FiveM clothing & character menu with NUI | Lua |
-| [**portfolioV1**](https://github.com/Koumarianos/portfolioV1) | Personal portfolio website source code | HTML |
-| [**password-generator**](https://github.com/Koumarianos/password-generator) | Generate a secure random password based on your settings | Python |
 | [**koumarianos.com**](https://koumarianos.com/) | My personal website, live | Web |
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=Koumarianos&theme=gruvbox&hide_border=true" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Koumarianos&theme=gruvbox" alt="Profile Details" />
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Koumarianos&theme=gruvbox" alt="Repos per Language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Koumarianos&theme=gruvbox" alt="Stats" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Koumarianos&theme=gruvbox&hide_border=true" alt="Activity Graph" width="100%" />
 
 </div>
 
