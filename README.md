@@ -2,19 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282828,100:e6d3a3&height=200&section=header&text=Konstantinos%20Koumarianos&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CS%20Student%20%40%20UoA%20%7C%20Web%20Developer&descAlignY=55&descSize=18" width="100%" alt="Header" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=e6d3a3&center=true&vCenter=true&width=600&lines=CS+Student+@+University+of+Athens;Linux+%26+Terminal+Enthusiast;Building+Websites+%26+Web+Apps;Always+Learning+New+Things" alt="Typing SVG" />
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8a6d2b&center=true&vCenter=true&width=520&lines=CS+Student+@+University+of+Athens;Linux+%26+Terminal+Enthusiast;Building+Websites+%26+Web+Apps;Always+Learning+New+Things" alt="Typing SVG" />
 
 <a href="https://koumarianos.com/"><img src="https://img.shields.io/badge/-Website-007acc?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=282828" alt="Website" /></a>
 <a href="https://www.linkedin.com/in/koumarianos/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=282828" alt="LinkedIn" /></a>
 <a href="mailto:koumarianoskonstantinos24@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=282828" alt="Email" /></a>
 
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=Koumarianos&style=flat-square&color=e6d3a3" alt="Profile Views" />
 <img src="https://img.shields.io/github/followers/Koumarianos?style=flat-square&color=e6d3a3&labelColor=282828" alt="Followers" />
-<img src="https://img.shields.io/github/stars/Koumarianos?style=flat-square&color=e6d3a3&labelColor=282828" alt="Stars" />
 
 </div>
 
@@ -23,10 +18,8 @@
 ## 🧑‍💻 About Me
 
 <div align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="450" alt="coding" />
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="coding" />
 </div>
-
-<br/>
 
 ```js
 const koumarianos = {
@@ -83,39 +76,16 @@ const koumarianos = {
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Koumarianos&theme=gruvbox&no-frame=true&row=1" alt="Trophies" />
-
-</div>
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Koumarianos&show_icons=true&theme=gruvbox&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Koumarianos&theme=gruvbox&hide_border=true" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Koumarianos&layout=compact&theme=gruvbox&hide_border=true" alt="Top Languages" />
-
-<br/><br/>
+<img src="https://streak-stats.demolab.com/?user=Koumarianos&theme=gruvbox&hide_border=true" alt="GitHub Streak" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Koumarianos&theme=gruvbox" alt="Profile Details" />
 
-<br/><br/>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Koumarianos&theme=gruvbox" alt="Repos per Language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Koumarianos&theme=gruvbox" alt="Most Commit Language" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Koumarianos&theme=gruvbox" alt="Stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Koumarianos&theme=gruvbox&utcOffset=3" alt="Productive Time" />
-
-<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Koumarianos&theme=gruvbox&hide_border=true" alt="Activity Graph" width="100%" />
 
@@ -127,8 +97,11 @@ const koumarianos = {
 
 <div align="center">
 
-<a href="https://github.com/Koumarianos/portfolioV1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Koumarianos&repo=portfolioV1&theme=gruvbox&hide_border=true" alt="Portfolio" /></a>
-<a href="https://github.com/Koumarianos/password-generator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Koumarianos&repo=password-generator&theme=gruvbox&hide_border=true" alt="Password Generator" /></a>
+| Project | Description |
+|---|---|
+| [**portfolioV1**](https://github.com/Koumarianos/portfolioV1) | Personal portfolio website |
+| [**password-generator**](https://github.com/Koumarianos/password-generator) | Generate a secure random password based on your settings |
+| [**koumarianos.com**](https://koumarianos.com/) | My personal website |
 
 </div>
 
